@@ -17,7 +17,7 @@ permissions:
 jobs:
   publish:
     name: Server image CUDA ${{ matrix.cuda }} / Ubuntu ${{ matrix.ubuntu }}
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     timeout-minutes: 45
     strategy:
       fail-fast: false
